@@ -15,10 +15,9 @@ I'm passionate about **Design & Motion** with experience in **After Effects, Ill
 
 ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
+## Projects 💻
 
-## Featured Projects 💻
-
-### [Showreel 2019](https://vimeo.com/388328452)
+### [Showreel](https://chermagne.hurrystudios.com/showreel/)
 
 This is a **collection of some of my most hands-on motion design work** built with **After Effects, Cinema4D, Davinci, etc...**
 
